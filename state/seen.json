@@ -80,6 +80,22 @@
    "amount": 25.0,
    "at": "2026-11-29T08:14:01.869752+00:00"
   },
+  "Ayush441-python/AUREN#479": {
+   "amount": 50.0,
+   "at": "2026-11-30T09:20:58.633622+00:00"
+  },
+  "Ayush441-python/AUREN#483": {
+   "amount": 25.0,
+   "at": "2026-11-30T09:20:58.633622+00:00"
+  },
+  "Ayush441-python/AUREN#484": {
+   "amount": 50.0,
+   "at": "2026-11-30T09:20:58.633622+00:00"
+  },
+  "Ayush441-python/AUREN#494": {
+   "amount": 50.0,
+   "at": "2026-11-30T09:20:58.633622+00:00"
+  },
   "Ayush441-python/AUREN#67": {
    "amount": 50.0,
    "at": "2026-11-19T08:18:10.473109+00:00"
@@ -135,6 +151,14 @@
   "IES-BoilerRoom/asyncpg-savepoint-harness#2": {
    "amount": 600.0,
    "at": "2026-11-07T06:46:49.360165+00:00"
+  },
+  "IES-BoilerRoom/axi4-crossbar-qos-arbiter#1": {
+   "amount": 175.0,
+   "at": "2026-11-30T09:20:58.633622+00:00"
+  },
+  "IES-BoilerRoom/axi4-crossbar-qos-arbiter#2": {
+   "amount": 150.0,
+   "at": "2026-11-30T09:20:58.633622+00:00"
   },
   "IES-BoilerRoom/bgp-med-oscillation-verifier#1": {
    "amount": 450.0,
