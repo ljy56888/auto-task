@@ -1,5 +1,9 @@
 {
  "seen": {
+  "117HD/RLHD#1262": {
+   "amount": 150.0,
+   "at": "2026-12-08T11:33:40.290584+00:00"
+  },
   "1Hive/gardens-v2#974": {
    "amount": 5466.0,
    "at": "2026-11-09T07:32:24.462574+00:00"
@@ -487,6 +491,10 @@
   "WholeTroutMedia/protocol-conformance-relay#5": {
    "amount": 450.0,
    "at": "2026-11-17T08:44:35.460796+00:00"
+  },
+  "ZcashCommunityGrants/zcashcommunitygrants#630": {
+   "amount": 500.0,
+   "at": "2026-12-08T11:33:40.290584+00:00"
   },
   "abdulsalam-create/bounty-watch#215": {
    "amount": 3000.0,
