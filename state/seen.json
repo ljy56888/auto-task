@@ -420,6 +420,14 @@
    "amount": 500.0,
    "at": "2026-11-08T06:52:45.425026+00:00"
   },
+  "RudyRH247/the-open-ring#19": {
+   "amount": 45.0,
+   "at": "2026-12-14T15:10:24.664615+00:00"
+  },
+  "RudyRH247/the-open-ring#20": {
+   "amount": 45.0,
+   "at": "2026-12-14T15:10:24.664615+00:00"
+  },
   "Sidiora-Labs/paxeer-monorepo#1232": {
    "amount": 10000.0,
    "at": "2026-10-30T06:42:44.041181+00:00"
@@ -939,6 +947,14 @@
   "trade-marketplace/main#534": {
    "amount": 30.0,
    "at": "2026-11-11T07:27:23.320322+00:00"
+  },
+  "turfin-logic/bounty-finder-bot#3": {
+   "amount": 2000000.0,
+   "at": "2026-12-14T15:10:24.664615+00:00"
+  },
+  "turfin-logic/bounty-finder-bot#4": {
+   "amount": 10000.0,
+   "at": "2026-12-14T15:10:24.664615+00:00"
   },
   "vAPI-Network/vapi-network#143": {
    "amount": 100.0,
