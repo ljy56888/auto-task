@@ -324,6 +324,10 @@
    "amount": 250.0,
    "at": "2026-11-18T08:08:24.154198+00:00"
   },
+  "Mantitup-Org/vista#252": {
+   "amount": 125.0,
+   "at": "2026-12-15T19:57:36.358395+00:00"
+  },
   "PhanKhoa95/oss-bot-trap-benchmark#16": {
    "amount": 350.0,
    "at": "2026-11-08T06:52:45.425026+00:00"
@@ -955,6 +959,10 @@
   "turfin-logic/bounty-finder-bot#4": {
    "amount": 10000.0,
    "at": "2026-12-14T15:10:24.664615+00:00"
+  },
+  "turfin-logic/bounty-finder-bot#7": {
+   "amount": 10000.0,
+   "at": "2026-12-15T19:57:36.358395+00:00"
   },
   "vAPI-Network/vapi-network#143": {
    "amount": 100.0,
