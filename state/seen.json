@@ -444,6 +444,14 @@
    "amount": 50.0,
    "at": "2026-11-21T07:55:19.228450+00:00"
   },
+  "Soroban-escrow/escrow-app#288": {
+   "amount": 50.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "Soroban-escrow/escrow-app#331": {
+   "amount": 50.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
   "Soroban-escrow/escrow-backend#14": {
    "amount": 50.0,
    "at": "2026-11-07T06:46:49.360165+00:00"
@@ -631,6 +639,50 @@
   "chusmias258-dev/solana-validator-tx-ordering#1": {
    "amount": 75.0,
    "at": "2026-11-03T07:28:21.503066+00:00"
+  },
+  "digitopia376-sketch/bounty-board#1": {
+   "amount": 925.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "digitopia376-sketch/bounty-board#19": {
+   "amount": 925.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "digitopia376-sketch/bounty-board#2": {
+   "amount": 925.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "digitopia376-sketch/bounty-board#21": {
+   "amount": 925.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "digitopia376-sketch/bounty-board#22": {
+   "amount": 3000.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "digitopia376-sketch/bounty-board#23": {
+   "amount": 3000.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "digitopia376-sketch/bounty-board#24": {
+   "amount": 3000.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "digitopia376-sketch/bounty-board#3": {
+   "amount": 925.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "digitopia376-sketch/bounty-board#4": {
+   "amount": 3000.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "digitopia376-sketch/bounty-board#5": {
+   "amount": 3000.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "digitopia376-sketch/bounty-board#6": {
+   "amount": 3000.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
   },
   "farmmer938-lgtm/autonomous-zero-baht#47": {
    "amount": 150.0,
@@ -963,6 +1015,10 @@
   "turfin-logic/bounty-finder-bot#7": {
    "amount": 10000.0,
    "at": "2026-12-15T19:57:36.358395+00:00"
+  },
+  "turfin-logic/bounty-finder-bot#8": {
+   "amount": 505000.0,
+   "at": "2026-12-16T12:01:02.775769+00:00"
   },
   "vAPI-Network/vapi-network#143": {
    "amount": 100.0,
