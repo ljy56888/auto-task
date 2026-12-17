@@ -568,6 +568,10 @@
    "amount": 3000.0,
    "at": "2026-12-10T14:58:37.391303+00:00"
   },
+  "alfrexo95/bounty-bot#140": {
+   "amount": 925.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
   "alfrexo95/bounty-bot#68": {
    "amount": 750.0,
    "at": "2026-10-31T06:32:59.466684+00:00"
@@ -583,6 +587,10 @@
   "alwaystrueio/devx-bounties#3": {
    "amount": 475.0,
    "at": "2026-12-01T16:56:32.654261+00:00"
+  },
+  "amirmomeni177/bounty-watch#133": {
+   "amount": 1000.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
   },
   "amirmomeni177/bounty-watch#16": {
    "amount": 3000.0,
@@ -672,6 +680,10 @@
    "amount": 925.0,
    "at": "2026-12-16T12:01:02.775769+00:00"
   },
+  "digitopia376-sketch/bounty-board#36": {
+   "amount": 5000.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
   "digitopia376-sketch/bounty-board#4": {
    "amount": 3000.0,
    "at": "2026-12-16T12:01:02.775769+00:00"
@@ -683,6 +695,22 @@
   "digitopia376-sketch/bounty-board#6": {
    "amount": 3000.0,
    "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "digitopia376-sketch/bounty-board#62": {
+   "amount": 300.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "digitopia376-sketch/bounty-board#63": {
+   "amount": 300.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "digitopia376-sketch/bounty-board#64": {
+   "amount": 200.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "digitopia376-sketch/bounty-board#65": {
+   "amount": 150.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
   },
   "farmmer938-lgtm/autonomous-zero-baht#47": {
    "amount": 150.0,
@@ -768,6 +796,10 @@
    "amount": 50.0,
    "at": "2026-11-25T09:28:05.314456+00:00"
   },
+  "marsupialtail/quokka#66": {
+   "amount": 100.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
   "nick-transition/fitapp#103": {
    "amount": 150.0,
    "at": "2026-11-28T08:37:45.106411+00:00"
@@ -799,6 +831,18 @@
   "nick-transition/fitapp#142": {
    "amount": 100.0,
    "at": "2026-12-13T14:03:47.114355+00:00"
+  },
+  "nick-transition/fitapp#193": {
+   "amount": 100.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "nick-transition/fitapp#195": {
+   "amount": 100.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "nick-transition/fitapp#196": {
+   "amount": 125.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
   },
   "overturn-ai/overturn#20": {
    "amount": 150.0,
@@ -976,9 +1020,77 @@
    "amount": 100.0,
    "at": "2026-11-28T08:37:45.106411+00:00"
   },
+  "relayhop/ClaudeEarnSelf-runtime#1318": {
+   "amount": 150.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
   "s-os-agency/agents#8": {
    "amount": 1500.0,
    "at": "2026-11-15T07:26:18.176503+00:00"
+  },
+  "saidanihocine063-lab/floky-board#27": {
+   "amount": 925.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#28": {
+   "amount": 925.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#29": {
+   "amount": 925.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#39": {
+   "amount": 2000.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#40": {
+   "amount": 50.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#41": {
+   "amount": 3000.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#42": {
+   "amount": 100.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#43": {
+   "amount": 925.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#44": {
+   "amount": 150.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#45": {
+   "amount": 200.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#46": {
+   "amount": 300.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#47": {
+   "amount": 300.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#48": {
+   "amount": 300.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#49": {
+   "amount": 200.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#50": {
+   "amount": 300.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
+  },
+  "saidanihocine063-lab/floky-board#51": {
+   "amount": 150.0,
+   "at": "2026-12-17T06:49:38.893245+00:00"
   },
   "sybil-solutions/local-ai-registry#615": {
    "amount": 50.0,
