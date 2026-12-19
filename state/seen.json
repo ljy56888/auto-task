@@ -128,6 +128,18 @@
    "amount": 50.0,
    "at": "2026-10-26T13:50:29.983819+00:00"
   },
+  "Directcode2/floky-board#111": {
+   "amount": 50.0,
+   "at": "2026-12-19T05:52:38.946353+00:00"
+  },
+  "Directcode2/floky-board#113": {
+   "amount": 2000.0,
+   "at": "2026-12-19T05:52:38.946353+00:00"
+  },
+  "Directcode2/floky-board#114": {
+   "amount": 100.0,
+   "at": "2026-12-19T05:52:38.946353+00:00"
+  },
   "Earnly-Build/earnly#79": {
    "amount": 170.0,
    "at": "2026-10-29T06:41:31.493624+00:00"
@@ -743,6 +755,10 @@
   "isearchxsolve/bounty-proof#8": {
    "amount": 150.0,
    "at": "2026-10-30T06:42:44.041181+00:00"
+  },
+  "its-not-rocket-science/ananke#199": {
+   "amount": 100.0,
+   "at": "2026-12-19T05:52:38.946353+00:00"
   },
   "itsxwang/cash-register#1": {
    "amount": 150.0,
