@@ -644,6 +644,10 @@
    "amount": 25.0,
    "at": "2026-11-20T07:58:17.376160+00:00"
   },
+  "bad-antics/lateralus-lang#2520": {
+   "amount": 25.0,
+   "at": "2026-12-20T05:50:19.108177+00:00"
+  },
   "bad-antics/lateralus-lang#493": {
    "amount": 25.0,
    "at": "2026-11-23T08:30:24.611684+00:00"
@@ -867,6 +871,10 @@
   "nick-transition/fitapp#206": {
    "amount": 100.0,
    "at": "2026-12-18T06:07:05.990603+00:00"
+  },
+  "nick-transition/fitapp#226": {
+   "amount": 300.0,
+   "at": "2026-12-20T05:50:19.108177+00:00"
   },
   "overturn-ai/overturn#20": {
    "amount": 150.0,
