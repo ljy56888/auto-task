@@ -340,6 +340,22 @@
    "amount": 125.0,
    "at": "2026-12-15T19:57:36.358395+00:00"
   },
+  "NickAltstein/infini#18": {
+   "amount": 500.0,
+   "at": "2026-12-21T06:44:40.376223+00:00"
+  },
+  "NickAltstein/infini#20": {
+   "amount": 200.0,
+   "at": "2026-12-21T06:44:40.376223+00:00"
+  },
+  "NickAltstein/infini#21": {
+   "amount": 500.0,
+   "at": "2026-12-21T06:44:40.376223+00:00"
+  },
+  "NickAltstein/infini#38": {
+   "amount": 250.0,
+   "at": "2026-12-21T06:44:40.376223+00:00"
+  },
   "PhanKhoa95/oss-bot-trap-benchmark#16": {
    "amount": 350.0,
    "at": "2026-11-08T06:52:45.425026+00:00"
@@ -731,6 +747,10 @@
   "digitopia376-sketch/bounty-board#70": {
    "amount": 50.0,
    "at": "2026-12-18T06:07:05.990603+00:00"
+  },
+  "eewnah1/metaculus-forecasting#4": {
+   "amount": 750.0,
+   "at": "2026-12-21T06:44:40.376223+00:00"
   },
   "farmmer938-lgtm/autonomous-zero-baht#47": {
    "amount": 150.0,
@@ -1127,6 +1147,10 @@
   "saidanihocine063-lab/floky-board#53": {
    "amount": 50.0,
    "at": "2026-12-18T06:07:05.990603+00:00"
+  },
+  "siccfo/sic-escrow#111": {
+   "amount": 25.0,
+   "at": "2026-12-21T06:44:40.376223+00:00"
   },
   "sybil-solutions/local-ai-registry#615": {
    "amount": 50.0,
