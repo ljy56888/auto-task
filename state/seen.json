@@ -8,9 +8,21 @@
    "amount": 5466.0,
    "at": "2026-11-09T07:32:24.462574+00:00"
   },
+  "AI-WorkDeck/aiworkdeck#2519": {
+   "amount": 50.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
   "Agenta-AI/agenta#7914": {
    "amount": 100.0,
    "at": "2026-10-30T06:42:44.041181+00:00"
+  },
+  "Arrow-air/website#269": {
+   "amount": 40.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
+  "Arrow-air/website#270": {
+   "amount": 50.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
   },
   "Ayush441-python/AUREN#1": {
    "amount": 50.0,
@@ -356,6 +368,10 @@
    "amount": 250.0,
    "at": "2026-12-21T06:44:40.376223+00:00"
   },
+  "NoFxAiOS/nofx#1715": {
+   "amount": 50.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
   "PhanKhoa95/oss-bot-trap-benchmark#16": {
    "amount": 350.0,
    "at": "2026-11-08T06:52:45.425026+00:00"
@@ -452,6 +468,10 @@
    "amount": 500.0,
    "at": "2026-11-08T06:52:45.425026+00:00"
   },
+  "Roxonn-FutureTech/Roxonn-Platform#126": {
+   "amount": 50.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
   "RudyRH247/the-open-ring#19": {
    "amount": 45.0,
    "at": "2026-12-14T15:10:24.664615+00:00"
@@ -463,6 +483,10 @@
   "Sidiora-Labs/paxeer-monorepo#1232": {
    "amount": 10000.0,
    "at": "2026-10-30T06:42:44.041181+00:00"
+  },
+  "Silimate/bounties#8": {
+   "amount": 50.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
   },
   "Sirahwaz/Control-room#283": {
    "amount": 1325.0,
@@ -596,6 +620,10 @@
    "amount": 500.0,
    "at": "2026-11-04T07:10:10.066571+00:00"
   },
+  "akash-network/website#1496": {
+   "amount": 50.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
   "alfrexo95/bounty-bot#132": {
    "amount": 3000.0,
    "at": "2026-12-10T14:58:37.391303+00:00"
@@ -668,6 +696,14 @@
    "amount": 25.0,
    "at": "2026-12-20T05:50:19.108177+00:00"
   },
+  "bad-antics/lateralus-lang#2768": {
+   "amount": 200.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
+  "bad-antics/lateralus-lang#2779": {
+   "amount": 100.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
   "bad-antics/lateralus-lang#493": {
    "amount": 25.0,
    "at": "2026-11-23T08:30:24.611684+00:00"
@@ -683,6 +719,10 @@
   "chusmias258-dev/solana-validator-tx-ordering#1": {
    "amount": 75.0,
    "at": "2026-11-03T07:28:21.503066+00:00"
+  },
+  "cxlinux-ai/cx-web#67": {
+   "amount": 100.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
   },
   "digitopia376-sketch/bounty-board#1": {
    "amount": 925.0,
@@ -760,6 +800,10 @@
    "amount": 150.0,
    "at": "2026-11-25T09:28:05.314456+00:00"
   },
+  "firecrawl/firecrawl#6591": {
+   "amount": 100.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
   "hoozh/mesa-caliente#17": {
    "amount": 157.649,
    "at": "2026-11-03T07:28:21.503066+00:00"
@@ -775,6 +819,10 @@
   "ilhamraduanbis-source/toyol-digital#9": {
    "amount": 1325.0,
    "at": "2026-11-22T07:40:44.590477+00:00"
+  },
+  "imi-blockchain/change-requests#17": {
+   "amount": 25.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
   },
   "isearchxsolve/bounty-proof#1": {
    "amount": 150.0,
@@ -807,6 +855,10 @@
   "kouweizhu/agents-radar#756": {
    "amount": 5000.0,
    "at": "2026-11-01T07:04:00.520877+00:00"
+  },
+  "liana-banyan/librarian-mcp#59": {
+   "amount": 25.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
   },
   "limitlessprojects/Go-Hybrid#1813": {
    "amount": 75.0,
@@ -899,6 +951,14 @@
   "nick-transition/fitapp#226": {
    "amount": 300.0,
    "at": "2026-12-20T05:50:19.108177+00:00"
+  },
+  "nick-transition/fitapp#276": {
+   "amount": 100.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
+  "nkoteskey/Constellate#50": {
+   "amount": 50.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
   },
   "overturn-ai/overturn#20": {
    "amount": 150.0,
@@ -1156,9 +1216,17 @@
    "amount": 25.0,
    "at": "2026-12-21T06:44:40.376223+00:00"
   },
+  "swcstudiospace/PumpDesk#286": {
+   "amount": 50.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
   "sybil-solutions/local-ai-registry#615": {
    "amount": 50.0,
    "at": "2026-12-02T22:18:23.247430+00:00"
+  },
+  "sybil-solutions/local-ai-registry#776": {
+   "amount": 50.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
   },
   "tenstorrent/tt-metal#64575": {
    "amount": 750.0,
@@ -1200,9 +1268,21 @@
    "amount": 100.0,
    "at": "2026-12-04T01:39:51.262683+00:00"
   },
+  "vivirony955/ShopVerse#37": {
+   "amount": 35.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
+  "vivirony955/ShopVerse#39": {
+   "amount": 35.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
+  },
   "welshDog/HyperCode-V1#20": {
    "amount": 100.0,
    "at": "2026-12-13T14:03:47.114355+00:00"
+  },
+  "welshDog/HyperCode-V1#74": {
+   "amount": 50.0,
+   "at": "2026-12-23T06:49:50.692031+00:00"
   }
  }
 }
