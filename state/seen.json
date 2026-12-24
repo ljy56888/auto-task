@@ -24,6 +24,10 @@
    "amount": 50.0,
    "at": "2026-12-23T06:49:50.692031+00:00"
   },
+  "Arrow-air/website#279": {
+   "amount": 50.0,
+   "at": "2026-12-24T06:58:00.579461+00:00"
+  },
   "Ayush441-python/AUREN#1": {
    "amount": 50.0,
    "at": "2026-11-18T08:08:24.154198+00:00"
@@ -151,6 +155,14 @@
   "Directcode2/floky-board#114": {
    "amount": 100.0,
    "at": "2026-12-19T05:52:38.946353+00:00"
+  },
+  "Directcode2/floky-board#116": {
+   "amount": 50.0,
+   "at": "2026-12-24T06:58:00.579461+00:00"
+  },
+  "Directcode2/floky-board#117": {
+   "amount": 50.0,
+   "at": "2026-12-24T06:58:00.579461+00:00"
   },
   "Earnly-Build/earnly#79": {
    "amount": 170.0,
@@ -632,6 +644,14 @@
    "amount": 925.0,
    "at": "2026-12-17T06:49:38.893245+00:00"
   },
+  "alfrexo95/bounty-bot#141": {
+   "amount": 50.0,
+   "at": "2026-12-24T06:58:00.579461+00:00"
+  },
+  "alfrexo95/bounty-bot#142": {
+   "amount": 50.0,
+   "at": "2026-12-24T06:58:00.579461+00:00"
+  },
   "alfrexo95/bounty-bot#68": {
    "amount": 750.0,
    "at": "2026-10-31T06:32:59.466684+00:00"
@@ -655,6 +675,10 @@
   "amirmomeni177/bounty-watch#16": {
    "amount": 3000.0,
    "at": "2026-11-20T07:58:17.376160+00:00"
+  },
+  "amirmomeni177/bounty-watch#168": {
+   "amount": 5000.0,
+   "at": "2026-12-24T06:58:00.579461+00:00"
   },
   "amirmomeni177/bounty-watch#20": {
    "amount": 1500.0,
@@ -847,6 +871,10 @@
   "jdhart81/viridis-canon#155": {
    "amount": 50.0,
    "at": "2026-10-27T05:52:36.841652+00:00"
+  },
+  "jhipster/prettier-java#1180": {
+   "amount": 100.0,
+   "at": "2026-12-24T06:58:00.579461+00:00"
   },
   "khdrgdo/klink-ops-hub#31": {
    "amount": 100.0,
@@ -1140,6 +1168,10 @@
    "amount": 150.0,
    "at": "2026-12-17T06:49:38.893245+00:00"
   },
+  "remtion/payout-skip-index#13": {
+   "amount": 250.0,
+   "at": "2026-12-24T06:58:00.579461+00:00"
+  },
   "s-os-agency/agents#8": {
    "amount": 1500.0,
    "at": "2026-11-15T07:26:18.176503+00:00"
@@ -1275,6 +1307,14 @@
   "vivirony955/ShopVerse#39": {
    "amount": 35.0,
    "at": "2026-12-23T06:49:50.692031+00:00"
+  },
+  "vivirony955/ShopVerse#46": {
+   "amount": 75.0,
+   "at": "2026-12-24T06:58:00.579461+00:00"
+  },
+  "vivirony955/ShopVerse#49": {
+   "amount": 75.0,
+   "at": "2026-12-24T06:58:00.579461+00:00"
   },
   "welshDog/HyperCode-V1#20": {
    "amount": 100.0,
