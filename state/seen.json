@@ -268,6 +268,42 @@
    "amount": 300.0,
    "at": "2026-12-27T06:47:37.200342+00:00"
   },
+  "Bx1-dev/bounty-board#164": {
+   "amount": 25.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
+  "Bx1-dev/bounty-board#169": {
+   "amount": 25.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
+  "Bx1-dev/bounty-board#172": {
+   "amount": 25.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
+  "Bx1-dev/bounty-board#173": {
+   "amount": 25.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
+  "Bx1-dev/bounty-board#174": {
+   "amount": 200.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
+  "Bx1-dev/bounty-board#175": {
+   "amount": 2665.98,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
+  "Bx1-dev/bounty-board#177": {
+   "amount": 25.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
+  "Bx1-dev/bounty-board#180": {
+   "amount": 25.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
+  "Bx1-dev/bounty-board#181": {
+   "amount": 250.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
   "Directcode2/floky-board#111": {
    "amount": 50.0,
    "at": "2026-12-19T05:52:38.946353+00:00"
@@ -515,6 +551,10 @@
   "NoFxAiOS/nofx#1824": {
    "amount": 50.0,
    "at": "2026-12-27T06:47:37.200342+00:00"
+  },
+  "NoFxAiOS/nofx#1835": {
+   "amount": 50.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
   },
   "PhanKhoa95/oss-bot-trap-benchmark#16": {
    "amount": 350.0,
@@ -824,6 +864,10 @@
    "amount": 1500.0,
    "at": "2026-12-25T07:18:08.988851+00:00"
   },
+  "amirmomeni177/bounty-watch#178": {
+   "amount": 1000.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
   "amirmomeni177/bounty-watch#20": {
    "amount": 1500.0,
    "at": "2026-11-21T07:55:19.228450+00:00"
@@ -1084,6 +1128,14 @@
    "amount": 25.0,
    "at": "2026-12-25T07:18:08.988851+00:00"
   },
+  "liana-banyan/librarian-mcp#84": {
+   "amount": 25.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
+  "liana-banyan/librarian-mcp#85": {
+   "amount": 25.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
   "limitlessprojects/Go-Hybrid#1813": {
    "amount": 75.0,
    "at": "2026-10-26T13:50:29.983819+00:00"
@@ -1191,6 +1243,14 @@
   "nick-transition/fitapp#328": {
    "amount": 100.0,
    "at": "2026-12-27T06:47:37.200342+00:00"
+  },
+  "nick-transition/fitapp#336": {
+   "amount": 125.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
+  },
+  "nick-transition/fitapp#337": {
+   "amount": 100.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
   },
   "nkoteskey/Constellate#50": {
    "amount": 50.0,
@@ -1519,6 +1579,10 @@
   "turfin-logic/bounty-finder-bot#8": {
    "amount": 505000.0,
    "at": "2026-12-16T12:01:02.775769+00:00"
+  },
+  "urllib3/urllib3#5532": {
+   "amount": 100.0,
+   "at": "2026-12-28T07:39:44.309907+00:00"
   },
   "vAPI-Network/vapi-network#143": {
    "amount": 100.0,
